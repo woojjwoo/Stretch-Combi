@@ -1,0 +1,50 @@
+{
+  "Shoulder": [
+    { "name": "Cross-body arm pull", "how": "Pull one arm across your chest with the opposite hand and hold.", "duration": "Hold 30s, 3x each side" },
+    { "name": "Doorway chest opener", "how": "Place arms at 90° on a doorframe and gently lean forward.", "duration": "Hold 20s, 3x" },
+    { "name": "Overhead tricep stretch", "how": "Raise one arm, bend at elbow behind your head, and gently push down with the other hand.", "duration": "Hold 30s, 3x each side" },
+    { "name": "Pendulum swing", "how": "Lean forward with one hand on a table, let the other arm hang and swing gently in circles.", "duration": "30s each direction, 2x" },
+    { "name": "Behind-back clasp", "how": "Reach both arms behind your back, clasp fingers, and gently lift arms while opening chest.", "duration": "Hold 20s, 3x" },
+    { "name": "Neck-to-shoulder tilt", "how": "Tilt your ear toward your shoulder and hold, using one hand to gently add pressure.", "duration": "Hold 30s, 3x each side" }
+  ],
+  "Neck": [
+    { "name": "Chin tuck", "how": "Sit tall, gently pull your chin straight back to create a double chin position and hold.", "duration": "Hold 5s, 10 reps" },
+    { "name": "Side-to-side tilt", "how": "Slowly tilt your ear toward your shoulder until a stretch is felt, then switch sides.", "duration": "Hold 20s, 3x each side" },
+    { "name": "Levator scap stretch", "how": "Look down at a 45° angle, place hand on back of head, and gently apply light pressure.", "duration": "Hold 30s, 3x each side" },
+    { "name": "Neck rotation", "how": "Slowly rotate your head to look over one shoulder as far as comfortable, then hold.", "duration": "Hold 15s, 3x each side" },
+    { "name": "Upper trap stretch", "how": "Sit on one hand, tilt head away, and use the free hand to gently pull your head further.", "duration": "Hold 30s, 3x each side" },
+    { "name": "Forward neck stretch", "how": "Gently drop your chin to your chest and interlace fingers lightly on the back of your head.", "duration": "Hold 20s, 3x" }
+  ],
+  "Knee": [
+    { "name": "Standing quad stretch", "how": "Stand on one leg, pull the other foot toward your glutes, and hold your ankle.", "duration": "Hold 30s, 3x each side" },
+    { "name": "Seated hamstring stretch", "how": "Sit on the floor, extend one leg, and reach toward your toes while keeping your back straight.", "duration": "Hold 30s, 3x each side" },
+    { "name": "Calf wall stretch", "how": "Place hands on wall, step one foot back, press heel into floor, and lean forward.", "duration": "Hold 30s, 3x each side" },
+    { "name": "IT band stretch", "how": "Cross one ankle behind the other, lean sideways away from the back leg to feel a stretch along the outer thigh.", "duration": "Hold 30s, 3x each side" },
+    { "name": "Supine hamstring pull", "how": "Lie on your back, bring one knee to chest, then slowly straighten the leg toward the ceiling.", "duration": "Hold 20s, 3x each side" },
+    { "name": "Wall quad stretch", "how": "Kneel facing away from a wall, rest top of one foot on wall, and sit back slightly.", "duration": "Hold 30s, 3x each side" }
+  ],
+  "Lower back": [
+    { "name": "Knee-to-chest pull", "how": "Lie on your back, pull both knees to your chest, and hold while rocking gently.", "duration": "Hold 30s, 3x" },
+    { "name": "Child's pose", "how": "Kneel, sit back on heels, and extend arms forward on the floor with forehead down.", "duration": "Hold 45s, 3x" },
+    { "name": "Cat-cow stretch", "how": "On hands and knees, alternate between arching your back up and letting it sag down slowly.", "duration": "10 reps, 3 sets" },
+    { "name": "Supine twist", "how": "Lie on your back, bring one knee across your body toward the floor, and extend that arm out.", "duration": "Hold 30s, 3x each side" },
+    { "name": "Piriformis stretch", "how": "Lie on your back, cross one ankle over the opposite knee, and pull the uncrossed thigh toward your chest.", "duration": "Hold 30s, 3x each side" },
+    { "name": "Standing forward fold", "how": "Stand with feet hip-width apart, slowly hinge forward at the hips and let your arms hang.", "duration": "Hold 30s, 3x" }
+  ],
+  "Hip": [
+    { "name": "Low lunge hip flexor", "how": "Step one foot forward into a lunge, drop the back knee to the floor, and gently push hips forward.", "duration": "Hold 30s, 3x each side" },
+    { "name": "Figure-four stretch", "how": "Sit in a chair, cross one ankle over the opposite knee, and gently press down on the raised knee.", "duration": "Hold 30s, 3x each side" },
+    { "name": "Butterfly stretch", "how": "Sit on the floor, press soles of feet together, and gently press knees down toward the floor.", "duration": "Hold 30s, 3x" },
+    { "name": "90-90 hip stretch", "how": "Sit with both knees bent at 90°, one in front and one to the side, and lean slightly over the front leg.", "duration": "Hold 30s, 3x each side" },
+    { "name": "Standing hip circle", "how": "Stand with feet hip-width apart and slowly rotate your hips in large circles.", "duration": "10 circles each direction, 3x" },
+    { "name": "Supine glute stretch", "how": "Lie on your back, cross one ankle over the opposite knee, and pull both legs toward your chest.", "duration": "Hold 30s, 3x each side" }
+  ],
+  "Wrist": [
+    { "name": "Prayer stretch", "how": "Press palms together in front of chest and slowly lower hands toward your waist until you feel a stretch.", "duration": "Hold 20s, 3x" },
+    { "name": "Reverse prayer", "how": "Press backs of hands together below waist and slowly raise hands toward chest.", "duration": "Hold 20s, 3x" },
+    { "name": "Wrist flexor stretch", "how": "Extend one arm, pull fingers back gently with the other hand to stretch the underside of the wrist.", "duration": "Hold 20s, 3x each side" },
+    { "name": "Wrist extensor stretch", "how": "Extend one arm, curl fingers down and press the back of the hand toward you with the other hand.", "duration": "Hold 20s, 3x each side" },
+    { "name": "Wrist circle", "how": "Extend both arms and slowly rotate wrists in full circles, keeping fingers relaxed.", "duration": "10 circles each direction, 3x" },
+    { "name": "Finger spread stretch", "how": "Extend one hand and spread fingers as wide as possible, hold, then make a fist and release.", "duration": "10 reps, 3x each hand" }
+  ]
+}

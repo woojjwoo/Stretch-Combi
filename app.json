@@ -1,0 +1,25 @@
+{
+  "expo": {
+    "name": "StretchRelief",
+    "slug": "stretch-combi",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "automatic",
+    "splash": {
+      "backgroundColor": "#534AB7"
+    },
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.stretchrelief.app"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#534AB7"
+      },
+      "package": "com.stretchrelief.app"
+    },
+    "scheme": "stretchrelief",
+    "plugins": ["expo-router"]
+  }
+}
